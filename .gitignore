@@ -1,0 +1,11 @@
+# Working files: kept locally, not published on GitHub Pages
+
+# Logo variants, generator script and Spotify/Apple cover art
+logo-varianten/
+
+# Concept document and original logos
+assets/concept.pdf
+assets/logo-original-*.png
+
+# Local editor / preview settings
+.claude/
